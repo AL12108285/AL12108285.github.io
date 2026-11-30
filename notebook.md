@@ -493,22 +493,10 @@
 
 
 ## On the AP Exam
-image.png
-  - Many languages (and the AP CS Principles Exam) use return instead of report as the name of the command to give a value back at the end of a function call.
-  - The exam uses "value of a procedure" to mean the value the procedure returns when called. For example, "the value of double(5)" means 10.
-  - <img width="1574" height="100" alt="image" src="https://github.com/user-attachments/assets/1e392e2c-1970-40db-b2ee-e7f2620b0c13" />
+### Unit 1 Lab 2: Gossip
 
-<img width="775" height="432" alt="Screenshot 2026-09-16 6 13 00 PM" src="https://github.com/user-attachments/assets/334ed761-102c-4633-a5bf-2b1e31da5c7a" />
+<img width="1079" height="141" alt="Screenshot 2026-11-29 5 13 52 PM" src="https://github.com/user-attachments/assets/72e6cbb6-17ab-4d5a-a49a-386a2de9dcf7" />
 
-The procedures move() and turn_clockwise() aren't built in to the AP's language so they are written in lower case like other programmer-defined procedures.
-
-
-<img width="866" height="74" alt="Screenshot 2026-09-16 6 14 38 PM" src="https://github.com/user-attachments/assets/646522a6-4a73-4893-a69b-e72fd002e51a" />
-
-You may hear people use the term "pseudocode" to refer to this pseudo-language used on the AP CS Principles exam, but it's not pseudocode. Pseudocode isn't a programming language at all, it's the use of normal human language to describe an algorithm.
-
-
-<img width="744" height="43" alt="64107585-9ea4c8f005341fc44293e6d681d1cb93" src="https://github.com/user-attachments/assets/518d4215-c670-4171-bd76-16b52ac92c0b" />
 
 
 
