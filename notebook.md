@@ -6,10 +6,12 @@
 - [AP CSP Vocabulary](#ap-csp-vocabulary)
 - [Important Blocks](#important-blocks)
 - [On the AP Exam](#on-the-ap-exam)
-  Unit 1: Introduction to Programming
+
+   Unit 1: Introduction to Programming
   - [Lab 1 Click Alonzo](#lab-1-click-alonzo)
   - [Lab 2 Gossip](#lab-2-gossip)
   - [Lab 3 Modern Art With Polygons](#lab-3-modern-art-with-polygons)
+  
   Unit 2: Abstraction
   - [Lab 1 Games](#lab-1-games)
   - [Lab 2R Making Lists](#lab-2r-making-lists)
