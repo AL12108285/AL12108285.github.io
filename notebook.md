@@ -506,30 +506,38 @@
 
 
 ### Unit 2 Lab 1: Games
-<img width="1115" height="92" alt="64271382-3588edf25e9a912f5242f7f7ce397e4d" src="https://github.com/user-attachments/assets/2b548926-2dfe-43fe-83cd-2d2d53e26353" />
 
-<img width="1578" height="205" alt="64270461-9d6ec10c73c04fb7f567780f8a87109f" src="https://github.com/user-attachments/assets/074c947c-df2a-4aa7-84b7-d7f0ba4dd40f" />
+<img width="757" height="62" alt="Screenshot 2026-11-29 5 19 20 PM" src="https://github.com/user-attachments/assets/212aa7f7-c360-4cbf-9888-221dbe35bfac" />
+
+<img width="1055" height="218" alt="Screenshot 2026-11-29 5 19 45 PM" src="https://github.com/user-attachments/assets/78bd5baa-cd5d-4c09-aec6-8d948b58358e" />
+
+<img width="861" height="67" alt="Screenshot 2026-11-29 5 20 21 PM" src="https://github.com/user-attachments/assets/7ef30e55-e83c-468c-8064-88de6573294b" />
+
+<img width="1067" height="136" alt="Screenshot 2026-11-29 5 21 01 PM" src="https://github.com/user-attachments/assets/368364db-975b-4117-a2e9-9024e3bc3878" />
+
+<img width="885" height="37" alt="Screenshot 2026-11-29 5 21 34 PM" src="https://github.com/user-attachments/assets/8b5fd754-538d-4728-b75a-687d082f5446" />
+
+### Unit 2 Lab 2R: Making Lists
+
+<img width="1065" height="61" alt="Screenshot 2026-11-29 5 22 16 PM" src="https://github.com/user-attachments/assets/20d7edd2-64d7-4483-adb3-268362078d90" />
+
+<img width="1061" height="177" alt="Screenshot 2026-11-29 5 22 40 PM" src="https://github.com/user-attachments/assets/6ea7a85b-f0bb-4c7e-a997-c9e21f854221" />
+
+<img width="1073" height="138" alt="Screenshot 2026-11-29 5 23 11 PM" src="https://github.com/user-attachments/assets/f9f75f04-5489-466d-a4eb-bd992a833a82" />
+
+<img width="1014" height="355" alt="Screenshot 2026-11-29 5 24 04 PM" src="https://github.com/user-attachments/assets/3f8a7e54-3674-4f88-9523-0fb4d21df33b" />
+
+<img width="1057" height="281" alt="Screenshot 2026-11-29 5 24 22 PM" src="https://github.com/user-attachments/assets/032bbfdd-8e7a-4344-8923-47a187573296" />
+
+<img width="1054" height="192" alt="Screenshot 2026-11-29 5 25 09 PM" src="https://github.com/user-attachments/assets/a7c82cee-1cd5-417e-97b3-3b7be1b8942f" />
 
 
-
-
-<img width="1024" height="102" alt="64355842-a3194fe5f2f26e5ccb8f73eb07ed5da2" src="https://github.com/user-attachments/assets/663e25fe-60a5-49e6-8834-68bdd43874b5" />
-
-<img width="1551" height="172" alt="64424161-eb10717e67304d8b44f91cbf1c6e6dca" src="https://github.com/user-attachments/assets/28fde3cd-a750-42b6-89b5-29c3e7263a00" />
-
-<img width="1560" height="61" alt="64425246-59da433ec5109249a2e3422a05396215" src="https://github.com/user-attachments/assets/731a9003-baf1-40e0-ace3-8ebf0c66ba8d" />
-
-<img width="1484" height="143" alt="64425256-4e37efb2ca25a138092e50d987236f69" src="https://github.com/user-attachments/assets/0c0d9e28-3f7c-4cf1-84d6-3a17cf3d4dbf" />
-
-<img width="1196" height="118" alt="64425261-bc049f2e414c195acabd29d3bde26e8f" src="https://github.com/user-attachments/assets/840665cb-f7ec-4e15-a95b-734d58fc9591" />
-
-<img width="926" height="63" alt="64425274-bc00150f52bbe1a619594a47309756b1" src="https://github.com/user-attachments/assets/29efa287-4df1-49bd-bd4b-2b1892f614c5" />
-
-<img width="1541" height="457" alt="64425281-5ba84f571e3700f87e66359cb41397b1" src="https://github.com/user-attachments/assets/44149508-8f48-4110-87b6-6beeca26e59f" />
 
 ### Unit 2 Lab 3: Making Decisions, Page 1
 
-<img width="1519" height="161" alt="65346629-64ab579674cfe98633377b1823b2319c" src="https://github.com/user-attachments/assets/e455a3f0-a9e0-4f3a-840f-7d09d58c13ac" />
+<img width="1054" height="177" alt="Screenshot 2026-11-29 5 25 49 PM" src="https://github.com/user-attachments/assets/8974c2aa-3f88-44cb-ac53-7a59a74a12b5" />
+
+<img width="1053" height="52" alt="Screenshot 2026-11-29 5 26 42 PM" src="https://github.com/user-attachments/assets/64857309-c950-43f2-a8e2-1466bec03d8f" />
 
 
 
@@ -548,7 +556,19 @@
 ## BJC Labs Unit 1
 ### Lab 1 Click Alonzo
 If you're doing this in class, you should be working with a partner. It's not just for students; professional programmers work with partners too. If each of you is in front of a computer, one of you should keep Snap! open, and the other should keep this lab page open. If you are sharing a computer, use two browser tabs. 
+  
+  - You can find blocks in palettes with their matching color. Drag one block underneath another to snap them together.
+  - If your program doesn't work, look back at the picture of the code and make sure yours matches exactly. Make sure the two blocks are attached to each other by moving the when I am clicked block and checking that the go to block moves with it.Make sure that the first block says when I am (clicked) and not something else, and make sure that the second block says go to (random position) and not something else.
+
 Orange boxes contain the ideas you should still remember three years from now. Blocks that look like this can be used to detect an event such as clicking on the sprite, pressing a key, or clicking the green flag button. They tell the script to start that event that occurs. Because these blocks can sit only on top of a script (as a way to start the script), Snap! Programmers call them “hat blocks” Using events to control a program is called event-driven programming. Not every script needs a hot block; you can also run a script by clicking on it.
+
+  - A bunch of blocks clicked together are called a script
+  - Where the wait block goes in your script matters. Do you want the script to wait one time or each time Alonzo moves?
+  - To locate a file, you can type in the search bar at the top to see only a list of matching files (see the example on the right, where only "U1" files are shown).
+  - The partner has a copy—not a shared file. So, if one person changes the project their account, it will not change in the other person's account; they will need to save it to their account again to have the change.
+  - Blue "If There Is Time" boxes have optional activities that are not required for this course. If you finish everything else on the page early, try these instead of jumping ahead to the next page. If you have a smartphone, you'll definitely want to click this one.
+  - You can change the change effect input number (for either instance of the block) and/or the wait time to make the game easier or harder.
+  - The say block with an empty text in the white input slot will make the sprite say nothing.
 
 ### Lab 2 Gossip
 How not to do pair programming:
