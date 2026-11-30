@@ -6,14 +6,16 @@
 - [AP CSP Vocabulary](#ap-csp-vocabulary)
 - [Important Blocks](#important-blocks)
 - [On the AP Exam](#on-the-ap-exam)
-- [BJC Labs Unit 1](#bjc-labs-unit-1)
+  Unit 1: Introduction to Programming
   - [Lab 1 Click Alonzo](#lab-1-click-alonzo)
   - [Lab 2 Gossip](#lab-2-gossip)
   - [Lab 3 Modern Art With Polygons](#lab-3-modern-art-with-polygons)
-- [BJC Labs Unit 2](#bjc-labs-unit-2)
+  Unit 2: Abstraction
   - [Lab 1 Games](#lab-1-games)
   - [Lab 2R Making Lists](#lab-2r-making-lists)
   - [Lab 3 Making Decisions](#lab-3-making-decisions)
+- [BJC Labs Unit 1](#bjc-labs-unit-1)
+- [BJC Labs Unit 2](#bjc-labs-unit-2)
 - [Notebook Style Guide](#markdown-style-guide-for-coding-notebooks)
   - [Headings](#headings)
   - [Text Formatting](#text-formatting)
