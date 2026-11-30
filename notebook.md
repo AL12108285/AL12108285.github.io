@@ -555,14 +555,14 @@
 
 ## BJC Labs Unit 1
 ### Lab 1 Click Alonzo
-If you're doing this in class, you should be working with a partner. It's not just for students; professional programmers work with partners too. If each of you is in front of a computer, one of you should keep Snap! open, and the other should keep this lab page open. If you are sharing a computer, use two browser tabs. 
+  - If you're doing this in class, you should be working with a partner. It's not just for students; professional programmers work with partners too. If each of you is in front of a computer, one of you should keep Snap! open, and the other should keep this lab page open. If you are sharing a computer, use two browser tabs. 
   
-  - You can find blocks in palettes with their matching color. Drag one block underneath another to snap them together.
-  - If your program doesn't work, look back at the picture of the code and make sure yours matches exactly. Make sure the two blocks are attached to each other by moving the when I am clicked block and checking that the go to block moves with it.Make sure that the first block says when I am (clicked) and not something else, and make sure that the second block says go to (random position) and not something else.
+You can find blocks in palettes with their matching color. Drag one block underneath another to snap them together.
+If your program doesn't work, look back at the picture of the code and make sure yours matches exactly. Make sure the two blocks are attached to each other by moving the when I am clicked block and checking that the go to block moves with it.Make sure that the first block says when I am (clicked) and not something else, and make sure that the second block says go to (random position) and not something else.
 
-Orange boxes contain the ideas you should still remember three years from now. Blocks that look like this can be used to detect an event such as clicking on the sprite, pressing a key, or clicking the green flag button. They tell the script to start that event that occurs. Because these blocks can sit only on top of a script (as a way to start the script), Snap! Programmers call them “hat blocks” Using events to control a program is called event-driven programming. Not every script needs a hot block; you can also run a script by clicking on it.
+  - Orange boxes contain the ideas you should still remember three years from now. Blocks that look like this can be used to detect an event such as clicking on the sprite, pressing a key, or clicking the green flag button. They tell the script to start that event that occurs. Because these blocks can sit only on top of a script (as a way to start the script), Snap! Programmers call them “hat blocks” Using events to control a program is called event-driven programming. Not every script needs a hot block; you can also run a script by clicking on it.
 
-  - A bunch of blocks clicked together are called a script
+A bunch of blocks clicked together are called a script
   - Where the wait block goes in your script matters. Do you want the script to wait one time or each time Alonzo moves?
   - To locate a file, you can type in the search bar at the top to see only a list of matching files (see the example on the right, where only "U1" files are shown).
   - The partner has a copy—not a shared file. So, if one person changes the project their account, it will not change in the other person's account; they will need to save it to their account again to have the change.
@@ -576,11 +576,13 @@ The biggest mistake in pair programming is for the navigator to tune out and let
 
 Abstraction is the most fundamental idea in computer science, but it’s hard to define until you’ve seen some examples. The most basic kind of abstraction is to give a name to something in a program. For example, here we gave the name who to the idea “pick an item at random from this list of people (or cats).” This is called procedural abstraction because we use a procedure (a block) to name the idea. This makes your code readable. You’ll see other kinds of abstraction later.
 
-<img width="1582" height="176" alt="image" src="https://github.com/user-attachments/assets/31be6d56-1007-4d73-a8d2-130491235483" />
+<img width="990" height="423" alt="Screenshot 2026-11-29 5 35 05 PM" src="https://github.com/user-attachments/assets/584e2a68-9557-4d8e-9555-9239cbc20fcf" />
 
-<img width="1583" height="357" alt="image" src="https://github.com/user-attachments/assets/5a020c82-d091-4ff9-bea1-1897f545921d" />
+<img width="390" height="119" alt="Screenshot 2026-11-29 5 35 48 PM" src="https://github.com/user-attachments/assets/2f28cf32-a2e5-4c57-8f22-bcacf5dc7de2" />
 
-<img width="1584" height="282" alt="image" src="https://github.com/user-attachments/assets/3a785af0-4d63-47cc-8591-e99db5cbdd63" />
+  - Because you chose the reporter shape, the block editor opens with a report block already attached to the hat block. Whatever input you give to report will become the value reported by your new block.
+  - Why do I see plus signs around gossip 2 in Snap! but they're not in this picture? Normally, when you are using the Block Editor, you see plus signs because you have to click on them to add inputs to your blocks. But to show you the finished code here, it looks cleaner without the plus signs.
+  - Purple "Take It Further" boxes have more challenging activities that are not required. If you finish everything else on the page early, try these instead of jumping ahead to the next page.
 
 ### Lab 3 Modern Art With Polygons
 Using Visible Stepping
@@ -627,10 +629,12 @@ As long as your polygon block draws the right picture, it doesn't matter to the 
 
 The for block's default counter name, i stands for "index." You can change this name by clicking it. To use the counter, drag it into the script.
 
-
-
-
-
+Lab 4: Protecting Your Privacy
+Don't be too afraid of the criminal possibilities. Sharing information online is like crossing the street: Don't be afraid to do it, but do it carefully.
+### .
+There are even companies whose sole business is to collect information about you from other companies, large or small, that you use online. (One of the authors looked himself up at Acxiom, one of those companies, and here's what he found. The information circled in red is incorrect.) But the biggest data gatherers are Google, cell phone carriers, Facebook, and governments, such as the US government or the Chinese government.
+### .
+They do this mainly so you'll see how easy it is to get results you want. For example, if you always order books from Amazon, but your friend always orders from Barnes & Noble, then when you search for the same book, you'll get Amazon as the first link and your friend will get Barnes & Noble. That may not be a problem, but this is: If I get news from the liberal New York Times, and you read the conservative Fox News, then, over time, I'll see only ideas I already agree with, and you'll see only the ones you already agree with, very different from mine. This situation is called a search bubble. We're stuck in two different bubbles. That's not because Google wants to prevent us seeing each other's ideas, but because the same algorithms that give each of us our favorite bookstore also gives each of us our favorite news source.
 
 
 ## BJC Labs Unit 2
