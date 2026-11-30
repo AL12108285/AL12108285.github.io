@@ -669,12 +669,14 @@ The word "abstract" in computer science means making something easier to underst
 
 
 
+
 ## Lab 3 Making Decisions
 So, the input type of a conditional is Booleans, and the output type of a predicate is also Booleans.
 
 Along with "abstraction," these two ideas are among the most important in computer science. If you get in the habit of using them in your thinking, you'll have many fewer bugs in your programs, because you'll automatically double-check that the output type of a reporter matches the input type of the block in which you're trying to use it.
 
 
+<img width="992" height="66" alt="Screenshot 2026-11-29 5 51 05 PM" src="https://github.com/user-attachments/assets/3099970a-ab78-4a19-990b-0bc33a947669" />
 
 
 
