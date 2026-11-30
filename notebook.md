@@ -638,15 +638,36 @@ They do this mainly so you'll see how easy it is to get results you want. For ex
 
 
 ## BJC Labs Unit 2
+## Abstraction
 ### Lab 1 Games
 
-<img width="1336" height="457" alt="64271387-00499ef416c445c97c7f198364c1bbf7" src="https://github.com/user-attachments/assets/33de0e60-ba4e-435e-a1ed-5801879f0aa0" />
+<img width="799" height="595" alt="Screenshot 2026-11-29 5 43 41 PM" src="https://github.com/user-attachments/assets/ca1a00ea-98ba-4f18-9997-20b4f4736714" />
 
-<img width="1727" height="64" alt="64271402-81682fb6bbc529f52492820b861cb94a" src="https://github.com/user-attachments/assets/cf82bef5-ff39-46da-a062-2e04559fe20a" />
+In algebra, a variable is sometimes used for something whose value you don't know yet, and the goal is to find out its value. In programming you decide the values of variables.
+
+<img width="583" height="443" alt="Screenshot 2026-11-29 5 44 36 PM" src="https://github.com/user-attachments/assets/27a2013c-4eee-4b9d-9ca9-a85e82fe4a28" />
+
+When are global variables needed?
+Most of the time, script variables are a better choice because they can't be changed by some other part of the program, and so they reduce the chance of bugs. But if multiple scripts need access to a variable or if the information in that variable needs to be saved with your project, then use a global variable.
+
 
 If you save new work under an old filename, Snap! will overwrite your original project. Use "Save as..." from the Snap! menu to save with the new file name. When you load an older project and are about to make a big change, get in the habit of saving first, with the new name, before you change anything.
 
+<img width="1080" height="475" alt="Screenshot 2026-11-29 5 45 24 PM" src="https://github.com/user-attachments/assets/a9552bfc-529c-4992-9ce7-3451264faa6f" />
+
+If you're playing your game and you want to change the costume, you can just choose the costume you want by name, in the switch to costume block's pulldown menu. But imagine you're giving this game to a non-programmer friend to play. You want to program the selection of a new costume inside the game, so your friend doesn't have to know anything about blocks.
+
+<img width="1004" height="139" alt="Screenshot 2026-11-29 5 46 09 PM" src="https://github.com/user-attachments/assets/e2df912a-4e37-42f5-8e54-991ae77d50fc" />
+
+
 ## Lab 2R Making Lists
+
+Some programming languages use the word array instead of list.
+
+The word "abstract" in computer science means making something easier to understand, not harder! ADTs help you create cleaner, more readable code.
+
+
+
 
 ## Lab 3 Making Decisions
 So, the input type of a conditional is Booleans, and the output type of a predicate is also Booleans.
