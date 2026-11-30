@@ -497,6 +497,11 @@
 
 <img width="1079" height="141" alt="Screenshot 2026-11-29 5 13 52 PM" src="https://github.com/user-attachments/assets/72e6cbb6-17ab-4d5a-a49a-386a2de9dcf7" />
 
+<img width="1030" height="231" alt="Screenshot 2026-11-29 5 16 07 PM" src="https://github.com/user-attachments/assets/00abeda0-661f-4c17-b30d-54a27757c73b" />
+
+<img width="1068" height="68" alt="Screenshot 2026-11-29 5 16 34 PM" src="https://github.com/user-attachments/assets/3bd949e7-ddf9-46e6-9b34-1b251ea95122" />
+
+
 
 
 
