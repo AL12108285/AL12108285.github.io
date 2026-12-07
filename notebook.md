@@ -539,10 +539,10 @@
 ### Unit 2 Lab 3: Making Decisions, Page 1
 
 <img width="1054" height="177" alt="Screenshot 2026-11-29 5 25 49 PM" src="https://github.com/user-attachments/assets/8974c2aa-3f88-44cb-ac53-7a59a74a12b5" />
+" />
 
-<img width="1053" height="52" alt="Screenshot 2026-11-29 5 26 42 PM" src="https://github.com/user-attachments/assets/64857309-c950-43f2-a8e2-1466bec03d8f" />
 
-
+<img width="1053" height="52" alt="Screenshot 2026-11-29 5 26 42 PM" src="https://github.com/user-attachments/assets/64857309-c950-43f2-a8e2-1466bec03d8f
 
 
 
