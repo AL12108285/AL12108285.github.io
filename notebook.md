@@ -15,7 +15,7 @@
   - [Lab 1 Games](#lab-1-games)
   - [Lab 2R Making Lists](#lab-2r-making-lists)
   - [Lab 3 Making Decisions](#lab-3-making-decisions)
-
+  - [Lab 4 Making Computers do Math](#lab-4-making-computers-do-math)
 
 - [Notebook Style Guide](#markdown-style-guide-for-coding-notebooks)
   - [Headings](#headings)
@@ -536,16 +536,15 @@
 
 
 
-### Unit 2 Lab 3: Making Decisions, Page 1
+### Unit 2 Lab 3: Making Decisions
 
 <img width="1054" height="177" alt="Screenshot 2026-11-29 5 25 49 PM" src="https://github.com/user-attachments/assets/8974c2aa-3f88-44cb-ac53-7a59a74a12b5" />
 " />
+<img width="1053" height="52" alt="Screenshot 2026-11-29 5 26 42 PM" src="https://github.com/user-attachments/assets/64857309-c950-43f2-a8e2-1466bec03d8f" />
 
+### Unit 2 Lab 4: Making Computers do Math
 
-<img width="1053" height="52" alt="Screenshot 2026-11-29 5 26 42 PM" src="https://github.com/user-attachments/assets/64857309-c950-43f2-a8e2-1466bec03d8f
-
-
-
+<img width="1552" height="268" alt="66038988-d1cd6283a5237532352c5000cb3440f9" src="https://github.com/user-attachments/assets/e5fed255-ebbc-41f9-936c-c3a1b236fd73" />
 
 
 
@@ -681,8 +680,8 @@ Along with "abstraction," these two ideas are among the most important in comput
 
 <img width="992" height="66" alt="Screenshot 2026-11-29 5 51 05 PM" src="https://github.com/user-attachments/assets/3099970a-ab78-4a19-990b-0bc33a947669" />
 
-
-
+## Lab 4 Making Computers do Math
+The mod block reports the remainder when the first input is divided by the second. For example, ((17) mod (5)) reports 2 because when 17 is divided by 5, the remainder is 2. When one number divides another evenly, the remainder is 0. So for example, ((15) mod (5)) reports 0.
 
 
 
