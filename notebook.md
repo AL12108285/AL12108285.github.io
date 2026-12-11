@@ -250,6 +250,12 @@
      An ordered sequence of characters
 </details>
 
+### Lab 4: Making Computers do Math
+
+<details>
+  <summary>Software Library </summary>
+     a collection of procedures that can be used in programs.
+</details>
 
 
 
